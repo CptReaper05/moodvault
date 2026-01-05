@@ -99,13 +99,7 @@ pocket-therapist/
 └── constants/              # Theme & configuration
 ```
 
-## 🧪 Demo Mode
 
-For hackathon presentations, you can seed demo data:
-
-```bash
-# Coming soon: npm run seed-demo
-```
 
 ## 🔧 Development
 
